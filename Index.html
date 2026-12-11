@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>เสี่ยงเซียมซีออนไลน์ หลวงพ่อพระโตโคตะมะ วัดแสนสุข</title>
+<meta name="description" content="ตั้งจิตอธิษฐาน เสี่ยงเซียมซีออนไลน์ หลวงพ่อพระโตโคตะมะ วัดแสนสุข อ.วารินชำราบ จ.อุบลราชธานี">
+<meta name="theme-color" content="#8e1b1b">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+
+<!-- ภาพและข้อความตอนแชร์ลิงก์ใน LINE / Facebook
+     ★ แก้ ชื่อผู้ใช้ GitHub ใน 2 บรรทัดล่าง (og:url และ og:image) ให้ตรงกับของจริง ★ -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="เสี่ยงเซียมซีออนไลน์ หลวงพ่อพระโตโคตะมะ วัดแสนสุข">
+<meta property="og:description" content="ตั้งนะโม ๓ จบ อธิษฐาน แล้วเสี่ยงเซียมซีออนไลน์ได้ทุกที่ทุกเวลา">
+<meta property="og:url" content="https://watsaensukubon.github.io/siamsi/">
+<meta property="og:image" content="https://watsaensukubon.github.io/siamsi/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<style>
+  html,body{margin:0;height:100%;background:#5e0f0f;overflow:hidden}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
+  #load{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    color:#f3d58a;font:18px/1.6 sans-serif;background:radial-gradient(circle at 50% 0,#a8261f 0,#5e0f0f 70%);
+    transition:opacity .5s}
+  #load img{width:96px;height:96px;border-radius:50%;border:3px solid #c9952b;margin-bottom:14px;
+    animation:pulse 1.6s ease-in-out infinite}
+  @keyframes pulse{50%{transform:scale(1.06);box-shadow:0 0 24px #c9952b}}
+  #load.hide{opacity:0;pointer-events:none}
+</style>
+</head>
+<body>
+  <div id="load"><img src="icon.png" alt="">กำลังเปิด…</div>
+
+  <!-- ★ ลิงก์ /exec ของ Apps Script (ถ้า Deploy ใหม่แบบ "New deployment" แล้วได้ลิงก์ใหม่ ให้แก้ตรงนี้) ★ -->
+  <iframe id="app"
+    src="https://script.google.com/macros/s/AKfycbwO78bR1BSvwE_KdPMXdaHnF6yhACoCrYk5DWuoDock5hcnkLlOGVeY4xaEFXNFYw_c/exec"
+    title="เสี่ยงเซียมซีออนไลน์" allow="clipboard-write; web-share; fullscreen"></iframe>
+
+  <script>
+    var app = document.getElementById('app'), load = document.getElementById('load');
+    app.addEventListener('load', function(){ load.classList.add('hide'); });
+    setTimeout(function(){ load.classList.add('hide'); }, 8000); // กันค้าง ถ้าเน็ตช้า
+  </script>
+</body>
+</html>
